@@ -1,0 +1,20 @@
+node_modules
+dist
+.analysis
+*.tsbuildinfo
+.DS_Store
+coverage
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Planilhas e faturas locais
+*.[xX][lL][sS][xX]
+*.[pP][dD][fF]
+*.[xX][lL][sS]
+*.[xX][lL][sS][mM]
+*.[cC][sS][vV]
+*.[oO][fF][xX]
+*.[oO][dD][sS]
